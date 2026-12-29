@@ -17,6 +17,12 @@ allprojects {
     apply {plugin('org.springframework.boot')}
     apply {plugin('io.spring.dependency-management')}
 
+    java {
+        toolchain {
+            languageVersion = JavaLanguageVersion.of(21)
+        }
+    }
+
 
     dependencies {
         compileOnly 'org.projectlombok:lombok'

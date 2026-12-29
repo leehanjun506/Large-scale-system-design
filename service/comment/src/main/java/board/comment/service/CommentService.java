@@ -5,7 +5,7 @@ import board.comment.repository.CommentRepository;
 import board.comment.service.request.CommentCreateRequest;
 import board.comment.service.response.CommentPageResponse;
 import board.comment.service.response.CommentResponse;
-import jakarta.transaction.Transactional;
+import org.springframework.transaction.annotation.Transactional;
 import kuke.board.common.snowflake.Snowflake;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
